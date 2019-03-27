@@ -1,1 +1,1 @@
-Pizdjuki ebanye!
+ Welcome to the wpt wiki!
